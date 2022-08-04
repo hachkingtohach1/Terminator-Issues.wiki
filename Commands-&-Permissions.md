@@ -4,3 +4,5 @@
 * **/terminator notify:** -- ```Send message to all online staff```
 * **/terminator toggle-notify:** -- ```Toggle notify message output```
 * **/terminator kick:** -- ```Kick a player```
+
+# Permissions
