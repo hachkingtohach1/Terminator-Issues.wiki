@@ -2,7 +2,6 @@
 ## Combat​
 * > KillAura​
 * > Reach​
-* > Criticals​
 * > Hitbox​
 * > AimAssist​
 * > AutoClicker​
