@@ -1,6 +1,7 @@
 Welcome to the Terminator-Issues wiki!
 
 ## Review
+* [Detects](https://github.com/hachkingtohach1/Terminator-Issues/wiki/Detects)
 
 ## Basic Tutorials
 * [Installation](https://github.com/hachkingtohach1/Terminator-Issues/wiki/Installation)
