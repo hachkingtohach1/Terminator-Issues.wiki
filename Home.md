@@ -1,5 +1,5 @@
 Welcome to the Terminator-Issues wiki!
 
 ## Basic Tutorials
-* [Installation]()
+* [Installation](https://github.com/hachkingtohach1/Terminator-Issues/wiki/Installation)
 * [Commands & Permissions]()
