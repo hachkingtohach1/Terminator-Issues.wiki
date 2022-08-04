@@ -1,7 +1,7 @@
 # Guide
 ## Server Software
 * Supports server software: [PocketMine-PMMP](https://github.com/pmmp/PocketMine-MP), [Steadfast2](https://github.com/Hydreon/Steadfast2), [NetherGames-PMMP](https://github.com/NetherGamesMC/PocketMine-MP)
-* Supports API PMMP: **3.x.x -> 4.x.x**
+* Supports API PMMP: **3.x.x -> 5.x.x**
 * Supports Minecraft Bedrock version: 1.12.x/1.13.x/1.14.x/1.15.x/1.16.x/1.17.x/1.18.x/1.19.x
 
 ## Dependency
