@@ -1,1 +1,1 @@
-### `Terminator is an advanced anti-cheat, which can handle soldering thousands of players in a single-run server, supports most versions of Minecraft Bedrock_Edition from 1.12.x to 1.19.x and all source code from PocketMine-PMMP or fork from it from API 3 to 5.`
+### ```Terminator is an advanced anti-cheat, which can handle soldering thousands of players in a single-run server, supports most versions of Minecraft Bedrock_Edition from 1.12.x to 1.19.x and all source code from PocketMine-PMMP or fork from it from API 3 to 5.```
