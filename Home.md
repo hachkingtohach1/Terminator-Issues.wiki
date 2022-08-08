@@ -9,3 +9,5 @@ Welcome to the Terminator-Issues wiki!
 * [Commands & Permissions](https://github.com/hachkingtohach1/Terminator-Issues/wiki/Commands-&-Permissions)
 
 ## API
+* [API](https://github.com/hachkingtohach1/Terminator-Issues/wiki/API)
+* [PacketBase]()
