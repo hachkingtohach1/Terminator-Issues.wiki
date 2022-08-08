@@ -1,6 +1,6 @@
 ## Methods
 
-```
+```php
 public static function getInstance() :TerminatorAPIBackend;
 
 public function isBypass(string $display, int $hackType) :bool;
