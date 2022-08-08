@@ -1,3 +1,2 @@
-## Features
-
-<a href="https://www.flaticon.com/free-icons/performance" title="performance icons">Performance icons created by Freepik - Flaticon</a>
+## Performance
+Handle thousands of players on a single instance with absolutely no overhead
