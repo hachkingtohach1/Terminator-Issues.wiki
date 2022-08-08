@@ -1,5 +1,5 @@
 ## Methods
-
+### API resource: `\hachkingtohach1\terminator\api\TerminatorAPIBackend`
 ```php
 public static function getInstance() :TerminatorAPIBackend;
 
