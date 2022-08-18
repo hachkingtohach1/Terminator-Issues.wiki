@@ -6,4 +6,4 @@
 * **/terminator kick:** -- ```Kick a player```
 
 # Permissions
-**terminator.command** ```Permission to use the Terminator command.```
+```terminator.command``` **Permission to use the Terminator command.**
