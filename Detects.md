@@ -5,19 +5,17 @@
 * > Hitbox​
 * > AimAssist​
 * > AutoClicker​
-* > FastBow​
 * > Velocity (Vertical, Horizontal)​
 ## Movement​
 * > Speed​
 * > Motion (HighJump, LowHop, Step, Glide)​
 * > NoSlow​
 * > Fly​
-* > Vehicle (BoatFly, EntityFly)​
 * > Elytra*​
 * > Jesus​
 * > NoFall​
 # Misc​
-* > Inventory (AutoArmor, ChestStealer, InventoryMove)​
+* > Inventory (AutoArmor, ChestStealer, InventoryMove, ClearInventory)​
 * > BadPackets (Many)​
 * > Interact (FastBreak, FastPlace, InteractRange, GhostHand)​
 * > Scaffold​
